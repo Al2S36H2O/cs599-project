@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 环境变量（敏感信息）
+.env
+.env.local
+.env.*.local
+
+# IDE 目录
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 编译产物
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+dist/
+node_modules/
+
+# 日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
